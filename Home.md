@@ -2,10 +2,10 @@
 _Latest version: 1.0.6_
 _Requires Forge 1.7.10_
 
-## # How to use it
+## How to use it
 Use a connector to connect the transmitter to the receiver. To load the settings into the **_Shift + RMB_** connector on the transmitter unit. To load the settings from the connector to the **_RMB_** receiver by the receiver unit.
 
-## # Crafts
+## Crafts
 **Transmitter**
 
 ![transmitter](https://i.imgur.com/qER0iKx.png)
